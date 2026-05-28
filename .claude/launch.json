@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "C:\\Users\\dines\\Downloads\\Hacker-themed portfolio webpage (Community) (1)\\node_modules\\.bin\\vite.cmd",
+      "runtimeArgs": ["--host", "0.0.0.0"],
+      "port": 5173,
+      "env": {
+        "PATH": "C:\\Program Files\\nodejs;${env:PATH}"
+      }
+    }
+  ]
+}
